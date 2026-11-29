@@ -1,0 +1,1 @@
+Seed 9 flat baseline (10.9.0.0/24): pc1 (10.9.0.10) -> host1 (10.9.0.20) reachable, 0% packet loss.
